@@ -1,44 +1,12 @@
 <!DOCTYPE html>
-<html lang="en-CA">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drug Radio | Montreal Talk Show – Listen Live, Watch &amp; Call In</title>
-<meta name="description" content="Drug Radio is a frank, funny Montreal talk show about the stuff we all put in our bodies and heads, hosted by JC Moses. Listen live, watch on Rumble, chat and call in.">
-<link rel="canonical" href="https://drugradio.ca/">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#00214b">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Drug Radio">
-<meta property="og:url" content="https://drugradio.ca/">
-<meta property="og:title" content="Drug Radio – Montreal Talk Show">
-<meta property="og:description" content="Cuz you all on f'n drugs. A frank, funny talk show out of Montreal. Listen live, watch, chat and call in.">
-<meta property="og:image" content="https://drugradio.ca/og-image.jpg">
-<meta property="og:image:width" content="960">
-<meta property="og:image:height" content="540">
-<meta property="og:image:alt" content="Welcome to Drug Radio: Cuz you all on f'n drugs.">
-<meta property="og:locale" content="en_CA">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Drug Radio – Montreal Talk Show">
-<meta name="twitter:description" content="Cuz you all on f'n drugs. Listen live, watch, chat and call in.">
-<meta name="twitter:image" content="https://drugradio.ca/og-image.jpg">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "RadioSeries",
-  "name": "Drug Radio",
-  "alternateName": "Cuz you all on f'n drugs.",
-  "url": "https://drugradio.ca/",
-  "image": "https://drugradio.ca/og-image.jpg",
-  "description": "A frank, funny talk show out of Montreal about the stuff we all put in our bodies and heads. Guest stories, street interviews, a cooking segment and local Montreal music.",
-  "inLanguage": "en-CA",
-  "actor": {"@type": "Person", "name": "JC Moses"},
-  "countryOfOrigin": {"@type": "Country", "name": "Canada"},
-  "locationCreated": {"@type": "Place", "name": "Montreal, Quebec, Canada"},
-  "sameAs": ["https://rumble.com/user/DRUGRADIO"]
-}
-</script>
+<title>Drug Radio | Cuz you all on f'n drugs.</title>
+<meta name="description" content="Drug Radio is a frank, funny talk show out of Montreal about the stuff we all put in our bodies and heads. Listen live, watch, chat and call in.">
+<meta property="og:title" content="Drug Radio">
+<meta property="og:description" content="Cuz you all on f'n drugs. Listen live, watch, chat and call in.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -90,8 +58,18 @@ footer p{margin:6px 0}
 
   <section class="card" id="watch">
     <h2>Watch live</h2>
-    <iframe id="rumblePlayer" title="Drug Radio live video" width="640" height="360" src="https://rumble.com/embed/v7h96um/?pub=4r585u" frameborder="0" allowfullscreen></iframe>
+    <iframe id="rumblePlayer" title="Drug Radio live video" width="640" height="360" src="https://rumble.com/embed/v7h8erq/?pub=4r585u" frameborder="0" allowfullscreen></iframe>
     <p style="margin:12px 0 0;font-size:15px;color:var(--mute)">Player not loading? <a data-link="watch" href="#">Watch on Rumble</a></p>
+  </section>
+
+  <section class="card" id="playlistCard">
+    <h2>Playlists</h2>
+    <div id="playlists">
+    <p style="font-weight:700;color:var(--cyan);margin:4px 0 8px">Live Recordings</p>
+    <iframe title="Live Recordings" width="640" height="360" src="https://rumble.com/embed/v7hcxnw/?pub=4r585u" frameborder="0" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:12px;background:#000;margin-bottom:18px"></iframe>
+    <p style="font-weight:700;color:var(--cyan);margin:4px 0 8px">Guest Interviews</p>
+    <iframe title="Guest Interviews" width="640" height="360" src="https://rumble.com/embed/v7hd34o/?pub=4r585u" frameborder="0" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:12px;background:#000;margin-bottom:0"></iframe>
+    </div>
   </section>
 
   <section class="card" id="download">
@@ -106,7 +84,7 @@ footer p{margin:6px 0}
 
   <section class="card">
     <h2>What's on the show</h2>
-    <iframe id="promoVideo" loading="lazy" title="Drug Radio promo video" width="640" height="360" src="https://rumble.com/embed/v7h984w/?pub=4r585u" frameborder="0" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:12px;background:#000;margin:0 0 16px"></iframe>
+    <iframe id="promoVideo" title="Drug Radio promo video" width="640" height="360" src="https://rumble.com/embed/v7h984w/?pub=4r585u" frameborder="0" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:12px;background:#000;margin:0 0 16px"></iframe>
     <div class="grid">
       <div><h3>Real stories</h3><p>Guests and callers share their drug stories, from sugar to pharmaceuticals and everything in between.</p></div>
       <div><h3>Funny streeters</h3><p>Street interviews and bits that ask Montrealers what they're really putting in their bodies.</p></div>
@@ -138,7 +116,7 @@ footer p{margin:6px 0}
 // ===== EDIT THESE, then re-upload the file =====
 var CONFIG = {
   listenUrl:   "",   // web app or live-stream page link
-  rumbleEmbed: "https://rumble.com/embed/v7h96um/?pub=4r585u", // Rumble embed link (the iframe src); leave "" to hide the player
+  rumbleEmbed: "https://rumble.com/embed/v7h8erq/?pub=4r585u", // Rumble embed link (the iframe src); leave "" to hide the player
   watchUrl:    "https://rumble.com/user/DRUGRADIO/live",
   appStoreUrl: "",   // fill in once approved
   playUrl:     "",   // fill in once approved
@@ -163,6 +141,7 @@ document.querySelectorAll("[data-link]").forEach(function(a){
 if(CONFIG.appStoreUrl||CONFIG.playUrl)document.getElementById("soon").classList.add("hidden");
 var pl=document.getElementById("rumblePlayer");if(CONFIG.rumbleEmbed){pl.src=CONFIG.rumbleEmbed}else{document.getElementById("watch").classList.add("hidden")}
 document.getElementById("phone").textContent=CONFIG.phone||"Call-in number coming soon";
+
 </script>
 </body>
 </html>
