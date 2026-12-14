@@ -41,6 +41,33 @@ footer p{margin:6px 0}
 .hidden{display:none}
 #rumblePlayer{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:12px;background:#000}
 .logoSm{display:block;margin:0 auto 4px;width:240px;max-width:60%;border-radius:12px;border:2px solid var(--accent);box-shadow:0 0 18px rgba(70,206,255,.3)}
+
+/* Pack-a-Day Pantry animated graphic */
+.pap-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:radial-gradient(ellipse at 50% 85%,#241410,#120c0a 70%);border:3px solid #f5b700;margin:18px 0 12px;color:#fff4e0;font-family:Impact,"Arial Narrow Bold","Helvetica Neue",Arial,sans-serif;line-height:1}
+.pap-so{position:absolute;top:3%;left:3%;display:flex;align-items:center;gap:.5em;font-size:clamp(10px,2.2vw,16px);letter-spacing:.15em}
+.pap-so i{width:1.1em;height:1.1em;border-radius:50%;background:#e8322b;animation:papBlink 1s steps(2) infinite}
+.pap-sh{position:absolute;top:3%;right:3%;font-size:clamp(10px,2.2vw,16px);letter-spacing:.15em;color:#f5b700}
+.pap-title{position:absolute;top:13%;width:100%;text-align:center;text-transform:uppercase;font-size:clamp(26px,7.4vw,58px);line-height:.95;letter-spacing:.04em;text-shadow:3px 3px 0 #e8322b;animation:papPulse 3s ease-in-out infinite}
+.pap-title small{display:block;font-size:.4em;color:#f5b700;letter-spacing:.3em;text-shadow:none;margin-top:.3em}
+.pap-pack{position:absolute;left:50%;bottom:13%;width:20%;aspect-ratio:3/4;transform:translateX(-50%);animation:papBob 3s ease-in-out infinite}
+.pap-box{position:absolute;inset:22% 0 0;background:#f2e6cf;border:3px solid #1a1210;border-radius:4px 4px 8px 8px;display:grid;place-items:center;color:#1a1210;text-align:center;font-size:clamp(7px,1.9vw,14px);line-height:1.05;text-transform:uppercase}
+.pap-box b{display:block;color:#e8322b;font-size:1.5em;font-weight:400}
+.pap-lid{position:absolute;left:0;right:0;top:0;height:26%;background:#e8322b;border:3px solid #1a1210;border-radius:6px 6px 0 0;transform-origin:50% 100%;animation:papLid 6s ease-in-out infinite}
+.pap-f{position:absolute;left:50%;bottom:30%;font-size:clamp(20px,6vw,46px);opacity:0;animation:papFly 6s ease-out infinite;--x:0%;--r:0deg}
+.pap-f1{--x:-170%;--r:-25deg;animation-delay:.6s}.pap-f2{--x:-60%;--r:18deg;animation-delay:.8s}
+.pap-f3{--x:60%;--r:-12deg;animation-delay:1s}.pap-f4{--x:170%;--r:30deg;animation-delay:1.2s}
+.pap-s{position:absolute;left:50%;bottom:36%;width:.9em;height:3.2em;margin-left:-.45em;border-radius:50%;background:#d9d2c8;filter:blur(7px);opacity:0;font-size:clamp(8px,2vw,16px);animation:papSmoke 4s ease-out infinite}
+.pap-s2{animation-delay:1.3s;margin-left:.6em}.pap-s3{animation-delay:2.6s;margin-left:-1.5em}
+.pap-ticker{position:absolute;left:0;right:0;bottom:0;height:11%;background:#e8322b;overflow:hidden;display:flex;align-items:center;border-top:3px solid #1a1210}
+.pap-ticker span{white-space:nowrap;font-size:clamp(11px,2.6vw,20px);letter-spacing:.12em;text-transform:uppercase;animation:papTick 18s linear infinite;padding-left:100%}
+@keyframes papBlink{50%{opacity:.15}}
+@keyframes papPulse{50%{transform:scale(1.04)}}
+@keyframes papBob{50%{transform:translate(-50%,-5%)}}
+@keyframes papLid{0%,8%{transform:rotateX(0)}18%,70%{transform:rotateX(-115deg)}82%,100%{transform:rotateX(0)}}
+@keyframes papFly{0%{opacity:0;transform:translate(-50%,0) scale(.4)}12%{opacity:1}60%{opacity:1;transform:translate(calc(-50% + var(--x)),-300%) rotate(var(--r)) scale(1)}85%,100%{opacity:0;transform:translate(calc(-50% + var(--x)),-420%) rotate(calc(var(--r)*2)) scale(1)}}
+@keyframes papSmoke{0%{opacity:0;transform:translateY(0) scaleX(1)}25%{opacity:.55}100%{opacity:0;transform:translateY(-420%) scaleX(3)}}
+@keyframes papTick{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.pap-stage *{animation-duration:30s!important}}
 </style>
 </head>
 <body>
@@ -90,6 +117,15 @@ footer p{margin:6px 0}
       <div><h3>Funny streeters</h3><p>Street interviews and bits that ask Montrealers what they're really putting in their bodies.</p></div>
       <div><h3>The cooking segment</h3><p>How to cook with drugs. Yes, really. And the science behind the foods we crave.</p></div>
       <div><h3>Local music</h3><p>Montreal bands on the airwaves, because the city's sound deserves a stage.</p></div>
+      <div><h3>Pack-a-Day Pantry</h3><p>JC Moses digs into the surprising history of Big Tobacco’s takeover of the grocery aisle, from Kraft and General Foods to Oreos and Jell-O. Funny, fast, and a little uncomfortable. New segments drop regularly.</p></div>
+    </div>
+    <div class="pap-stage" role="img" aria-label="Animated Pack-a-Day Pantry graphic">
+      <div class="pap-so"><i></i>ON AIR</div><div class="pap-sh">DRUG RADIO</div>
+      <div class="pap-title">Pack-a-Day<br>Pantry<small>with JC Moses</small></div>
+      <div class="pap-s pap-s1"></div><div class="pap-s pap-s2"></div><div class="pap-s pap-s3"></div>
+      <div class="pap-pack"><div class="pap-box"><div>Pack-a-Day<b>Pantry</b>20 snacks</div></div><div class="pap-lid"></div></div>
+      <div class="pap-f pap-f1">🧀</div><div class="pap-f pap-f2">🍪</div><div class="pap-f pap-f3">🥤</div><div class="pap-f pap-f4">🍮</div>
+      <div class="pap-ticker"><span>Who owns your breakfast? ★ Philip Morris bought Kraft in 1988 ★ Oreo and Marlboro under one roof ★ Good to the last drop of plausible deniability ★ Drug Radio</span></div>
     </div>
   </section>
 
@@ -123,9 +159,7 @@ var CONFIG = {
   phone:       "",   // call-in number, e.g. "514-555-0123"
   email:       "",   // contact email
   schedule: [
-    ["Mon \u2013 Fri", "7:00 PM \u2013 9:00 PM"],
-    ["Saturday", "8:00 PM \u2013 11:00 PM"],
-    ["Sunday", "Replays"]
+    ["Saturday", "8:00 PM \u2013 10:00 PM"]
   ]
 };
 // ===============================================
